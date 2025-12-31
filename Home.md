@@ -1,7 +1,7 @@
 Welcome to the flashtetherusdt wiki!
 
 
-FlashTetherUSDT Wiki
+FlashTetherUSDT Wiki !
 
 - Welcome — this wiki brings together the project structure, usage instructions, testing and deployment steps, security guidance, and contribution processes in one place. You can get started quickly below or jump to the relevant section.
 
